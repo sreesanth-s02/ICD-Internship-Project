@@ -36,6 +36,10 @@ cd ICD-Internship-Project
 - Update the connection string(s) with your own database credentials.
 - Create any required tables in your database before running.
 
+
+https://github.com/user-attachments/assets/9b69d341-06a9-4e4b-be05-645fae93701a
+
+
 4. **Run the application**
 - Set `Project1ICD` as the startup project.
 - Press `F5` to build and run.
@@ -51,3 +55,7 @@ cd ICD-Internship-Project
 ## Internship Context
 
 This project was developed as part of my internship at **Industrial Controls and Drive Pvt. Ltd (ICD)** to practice building desktop user interfaces, handling authentication flows, and working with .NET 8 WinForms applications.
+
+Watch the video :
+https://youtu.be/_9NkIciPozU
+
