@@ -3,6 +3,11 @@
 This repository contains a Windows Forms (.NET 8) application built during my internship at **Industrial Controls and Drive Pvt. Ltd (ICD)**.  
 The project demonstrates a basic desktop authentication flow with login, registration, and welcome screens.
 
+## Developed by
+
+Sreesanth S
+C S Sudharsann
+
 ## Features
 
 - Login form with username and password fields.
