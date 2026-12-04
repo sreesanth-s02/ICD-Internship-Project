@@ -6,6 +6,7 @@ The project demonstrates a basic desktop authentication flow with login, registr
 ## Developed by
 
 Sreesanth S
+
 C S Sudharsann
 
 ## Features
